@@ -1,0 +1,13 @@
+data/raw/
+data/simulator.db
+tools/
+inspection.txt
+columns.txt
+inspect_files.py
+list_columns.py
+__pycache__/
+.pytest_cache/
+*.xlsx
+*.xlsm
+.streamlit/secrets.toml
+*.bak
